@@ -46,3 +46,11 @@ Performance evaluated based on output confidence scores and manual inspection an
 #### Output: API Confidence Score – 0.92
  
 It has shape - Shifted sevesal times , completely Throwing me off - track . efter a lot of observa tion , I have réalised that my dream has not morphed into something else . It is the same it was , but I have been defining it wrongly all these years . My dream is not to be a freelance Willustratoč as a freelance writes . My real dream is to live and work entirely on my Terms
+---
+
+## Why This Matters & What I'd Do Differently Today
+
+- **Why this matters**: Real-world OCR performance degrades non-linearly with stroke ambiguity, cursive ligatures, and ink bleed—and API confidence scores (`0.88–0.90` on the tough samples despite garbled words) are a classic reminder that model confidence is not always well-calibrated to downstream usability.
+- **What I'd do differently today**:
+  - Benchmark modern multimodal LLMs (e.g., Gemini 2.5 Flash / GPT-4o vision) side-by-side against Cloud Vision OCR—multimodal models use broader semantic context to resolve smudged or cursive words that character-level OCR misreads.
+  - Evaluate quantitatively using **Character Error Rate (CER)** and **Word Error Rate (WER)** against ground-truth transcripts instead of relying solely on API confidence scores and manual inspection.
